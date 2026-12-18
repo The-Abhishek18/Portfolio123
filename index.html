@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abhishek Kumar Singh | Portfolio</title>
+<meta name="claude:search" content="Animated personal portfolio of Abhishek Kumar Singh, a B.Tech computer science student from Bihar aiming for a data analyst internship. Has a typing SQL query intro, a photo card, a skills ticker, filterable skills table, projects and education timeline, with light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="aura" aria-hidden="true"></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top"><i>AK</i>Abhishek Kumar Singh</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+<button class="tbtn" id="theme" type="button" aria-label="Switch between light and dark theme">Dark mode</button></div>
+</nav></div><div class="bar" id="bar"></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<div class="query" aria-hidden="true"><span class="typed"><b>SELECT</b>&nbsp;*&nbsp;<b>FROM</b>&nbsp;students&nbsp;<b>WHERE</b>&nbsp;goal&nbsp;=&nbsp;<em>'data analyst'</em></span><span class="caret"></span></div>
+<h1>Abhishek Kumar Singh<span>turns data into answers.</span></h1>
+<p class="lede">B.Tech CSE student from Bihar. I build web apps with React and Node, and I'm now learning data science and machine learning to become a data analyst.</p>
+<div class="btns"><a class="btn main" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+
+<div class="card"><div class="sheet" id="sheet" role="group" aria-label="Quick facts about Abhishek">
+<div class="sheet-h"><span>students</span><span class="ok" id="rowsTxt">1 row</span></div>
+<div class="photo-box"><div class="card-wrap">
+<div class="ring"><div class="ph" id="ph">
+<span class="mono" aria-hidden="true">AK</span>
+<img id="photo" src="images/photo.jpg" alt="Portrait of Abhishek Kumar Singh">
+</div></div>
+<span class="chip a" aria-hidden="true">React</span><span class="chip b" aria-hidden="true">Python</span><span class="chip c" aria-hidden="true">SQL</span>
+</div></div>
+<dl>
+<div class="r"><dt>name</dt><dd>Abhishek Kumar Singh</dd></div>
+<div class="r"><dt>college</dt><dd>GEC Siwan, 5th semester</dd></div>
+<div class="r"><dt>cgpa</dt><dd class="big">8.65</dd></div>
+<div class="r"><dt>leetcode</dt><dd class="big">200+ solved</dd></div>
+<div class="r"><dt>looking for</dt><dd>Data analyst internship</dd></div>
+<div class="r"><dt>based in</dt><dd>Chapra, Bihar</dd></div>
+</dl>
+</div></div>
+</div>
+
+<div class="ticker" aria-hidden="true"><div class="track">
+<span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span><span>React</span><span>Node.js</span><span>Pandas</span><span>NumPy</span><span>Machine learning</span><span>Data structures</span>
+<span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span><span>React</span><span>Node.js</span><span>Pandas</span><span>NumPy</span><span>Machine learning</span><span>Data structures</span>
+</div></div>
+
+<section id="about"><div class="wrap about">
+<div class="rv">
+<h2>About me</h2>
+<p>I'm a computer science student at Government Engineering College, Siwan. I like learning by building, so most of what I know came from making things that run.</p>
+<p>I started with web development and algorithms. Now I'm adding Python, Pandas and NumPy, and the maths behind AI and machine learning, because I enjoy finding the story inside a dataset.</p>
+<p>I want practical work: projects people can use, and an internship where I can learn from real data.</p>
+</div>
+<div class="stats rv">
+<div class="stat"><b data-count="8.65" data-dec="2">8.65</b><small>CGPA in B.Tech CSE</small></div>
+<div class="stat"><b data-count="200" data-suf="+">200+</b><small>LeetCode problems</small></div>
+<div class="stat"><b data-count="3">3</b><small>languages: Java, Python, C</small></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="rv">
+<h2>Skills</h2>
+<p class="sub">Pick a group to filter the table.</p>
+<div class="tabs" role="group" aria-label="Filter skills">
+<button class="tab" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="tab" type="button" data-f="lang" aria-pressed="false">Languages</button>
+<button class="tab" type="button" data-f="web" aria-pressed="false">Web</button>
+<button class="tab" type="button" data-f="data" aria-pressed="false">Data and AI</button>
+<button class="tab" type="button" data-f="core" aria-pressed="false">Computer science</button>
+</div>
+<div class="scroll"><table class="tbl"><thead><tr><th>Skill</th><th>Group</th><th>Status</th></tr></thead><tbody id="rows">
+<tr data-g="lang"><td>Java</td><td>Language</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="lang"><td>Python</td><td>Language</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="lang"><td>C</td><td>Language</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="lang"><td>JavaScript</td><td>Language</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="lang data"><td>SQL</td><td>Language, data</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="web"><td>HTML and CSS</td><td>Web</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="web"><td>React</td><td>Web</td><td><span class="pill l">Building skills</span></td></tr>
+<tr data-g="web"><td>Node.js and Express</td><td>Web</td><td><span class="pill l">Building skills</span></td></tr>
+<tr data-g="web"><td>REST APIs</td><td>Web</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="data"><td>Pandas</td><td>Data</td><td><span class="pill">Learnt</span></td></tr>
+<tr data-g="data"><td>NumPy</td><td>Data</td><td><span class="pill">Learnt</span></td></tr>
+<tr data-g="data"><td>Maths for AI and ML</td><td>Data</td><td><span class="pill">Learnt</span></td></tr>
+<tr data-g="data"><td>Machine learning</td><td>Data</td><td><span class="pill l">Learning now</span></td></tr>
+<tr data-g="core"><td>Data structures and algorithms</td><td>Computer science</td><td><span class="pill">Comfortable</span></td></tr>
+<tr data-g="core"><td>DBMS, OS, Computer Networks</td><td>Computer science</td><td><span class="pill">Studied</span></td></tr>
+<tr data-g="core"><td>OOPS, DAA, COA</td><td>Computer science</td><td><span class="pill">Studied</span></td></tr>
+</tbody></table></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="rv">
+<h2>Projects</h2>
+<p class="sub">Things I built to learn how software works.</p>
+<div class="proj-list">
+<div class="proj"><div><h3>DSA Visualizer</h3><div class="stack">React, Vite, Node.js, Express</div></div>
+<p>Shows how sorting, pathfinding and BST algorithms work. The Node backend streams each step to the React app, and a scrubber lets you move forward and back through the run.</p>
+<a href="https://github.com/The-Abhishek18">View on GitHub</a></div>
+<div class="proj"><div><h3>AI Interview Coach</h3><div class="stack">React, Vite, Claude API</div></div>
+<p>A mock interview app that uses the Claude API to practise interview questions. I rebuilt it from one big file into clean, separate components.</p>
+<a href="https://github.com/The-Abhishek18">View on GitHub</a></div>
+<div class="proj"><div><h3>This portfolio</h3><div class="stack">HTML, CSS, JavaScript</div></div>
+<p>A responsive site on GitHub Pages with light and dark themes.</p>
+<a href="https://github.com/The-Abhishek18">View on GitHub</a></div>
+</div>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap rv">
+<h2>Education</h2>
+<p class="sub">&nbsp;</p>
+<ul class="tl" id="tl">
+<li><span class="when">July 2024 to May 2028</span><b>B.Tech, Computer Science and Engineering</b><br>Government Engineering College, Siwan, Bihar Engineering University. CGPA 8.65, now in the 5th semester.</li>
+<li><span class="when">2023</span><b>Class 12, BSEB</b><br>81%</li>
+<li><span class="when">2021</span><b>Class 10, BSEB</b><br>87%</li>
+</ul>
+</div></section>
+
+<section id="learning"><div class="wrap rv">
+<h2>What I'm learning now</h2>
+<p class="sub">My goal is a data analyst internship.</p>
+<div class="learn">
+<div class="done"><h3>Done</h3><ul><li>Python</li><li>Maths for AI and ML</li><li>Pandas</li><li>NumPy</li></ul></div>
+<div class="now"><h3>In progress</h3><ul><li>Data science</li><li>Machine learning</li><li>Daily LeetCode practice</li></ul></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap contact rv">
+<h2>Let's talk</h2>
+<p class="sub">I'm open to internships and projects. Email is the fastest way to reach me.</p>
+<a class="big2" href="mailto:krabhi7500@gmail.com">krabhi7500@gmail.com</a>
+<div class="cl"><a href="https://github.com/The-Abhishek18">GitHub: The-Abhishek18</a><a href="https://leetcode.com/u/PhantomAbhi/">LeetCode: PhantomAbhi</a><span>Chapra, Bihar, India</span></div>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; 2026 Abhishek Kumar Singh</div></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
